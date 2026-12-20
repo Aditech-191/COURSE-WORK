@@ -30,6 +30,6 @@ int main(void)
         default:
             printf("INVALID OPTION");
     }
-    printf("\nTHANK YOU FOR USING THE CALCULATOR");
+    printf("\nTHANK YOU FOR USING THE CALCULATOR hkkkkkkkkhhkjhkhk");
  return 0   
 }
