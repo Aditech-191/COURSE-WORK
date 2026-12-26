@@ -1,0 +1,41 @@
+START
+ OUTPUT  "TEA LEAF BUYING SYSTEM  GROUP 35"
+ OUTPUT  "Produce Buying-Case 30 Version F"
+  OUTPUT  "Enter leaf-quality grade (1 ,  2 or 3):
+  INPUT   grade
+  OUTPUT  "Enter total Weight of leaf (kg):  "
+  INPUT    totalWeight
+  OUTPUT  "Enter Weight of wet leaf  (kg): "
+  INPUT    wetWeight
+
+  IF grade <  1  OR  grade  >  3 THEN
+  OUTPUT "Rejected: Leaf-quality grade must be 1 , 2  or  3.  No slip is printed,"
+  ELSE IF totalWeight < 1  OR totalWeight > 5000 THEN
+  OUTPUT "Rejected: total Weight  must be a whole number from 1 to 5000 kg.  no slip printed. "
+  ELSE IF wetWeight < 0 or wetWeight > 5000 THEN
+  OUTPUT "Rejected: Weight of wet leaf must be a whole number from 0 to 5000kg . No slip printed."
+  ELSE  IF wetWeight > totalWeight THEN
+  OUTPUT "Rejected: Weight of wet leaf cannot exceed total weight . N slip is printed
+  ELSE
+  dryWeight = totalWeight -wetWeight
+  IF grade = 1 THEN
+   pricePerkg = 5000
+   ELSE IF grade = 2 THEN
+   pricePerkg = 4000
+   ELSE
+   pricePerkg = 3000
+   ENDIF
+   grosspay = dryWeight * pricePerkg
+   netpay = grosspay
+   OUTPUT "---------Produce Buying slip-----"
+   OUTPUT "Dry dryWeight: ",dryWeight, "kg" 
+   OUTPUT "Gross pay: " grosspay
+   OUTPUT "Netpay: "'netpay
+   ENDIF
+   END
+   
+
+
+
+  
+        
